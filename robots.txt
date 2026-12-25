@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://beriluner.github.io/sitemap.xml
